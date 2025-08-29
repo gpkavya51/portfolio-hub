@@ -1,2 +1,2 @@
-# portfolio-hub
-Portfolio project highlighting my development journey, featuring interactive sections for skills, projects, and contact.
+# Personal-portfolio
+"My personal portfolio site"
